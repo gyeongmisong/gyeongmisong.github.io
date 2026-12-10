@@ -1,0 +1,383 @@
+<title>송경미 포트폴리오</title>
+<meta name="claude:search" content="주문·결제 백엔드 개발자의 개인 포트폴리오. 재직 기간 연표, 전문 영역, 상황·결정·감수한 것·결과 형식의 설계 결정 네 가지, 최근 5년(2022~2026) 프로젝트 목록, 경력 요약, 학력과 자격, 연락처를 담았다. 흰 바탕과 콘크리트 회색 면, 노란 강조로 된 이력서 웹페이지.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: 채용 담당자와 시니어 면접관이 훑어 읽는 경력 문서
+   IDEA 건축 모노그래프. 최근 5년의 설계 결정과 프로젝트를 도면 목록처럼
+   PICTURE 2010~2026 재직 띠 위에 최근 5년 전환 시점을 찍은 연표
+   COLOUR 흰 바탕, 검정 잉크, 콘크리트 #e6e6e2 면, 검정 밴드, 노랑 #ffe600 하나
+   TYPE Hanken Grotesk + Noto Sans KR
+   LAYOUT 노트북: 이름·한 줄 소개 왼쪽, 핵심 수치 오른쪽, 아래 전폭 연표. 폰: 제목, 연표, 수치 순 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#ecebe7);--mute:light-dark(#55554f,#a6a59f);--rule:light-dark(#d8d8d4,#36362f);--plane:light-dark(#ececE8,#242422);--deep:light-dark(#141413,#0d0d0c);--mass:light-dark(#1d1d1b,#d9d8d2);--hi:#ffe600;--fillbg:light-dark(#fff6a8,#4a4410)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Hanken Grotesk','Noto Sans KR',system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+.plane{background:var(--plane)}
+.deep{background:var(--deep);color:#ecebe7;--mute:#a6a59f;--rule:#34342f;--fillbg:#4a4410}
+h1,h2,h3{margin:0;letter-spacing:-.02em;line-height:1.2;font-weight:700}
+h2{font-size:clamp(28px,3.2vw,38px)}
+h3{font-size:18px;line-height:1.35}
+p{margin:0}
+ul{margin:0}
+.lede{color:var(--mute);max-width:38em;margin-top:10px}
+.note{font-size:13px;color:var(--mute)}
+.fill{background:var(--fillbg);color:inherit;padding:0 4px;border-bottom:1px dashed currentColor}
+.tpl{font-size:13px;background:var(--fillbg);padding:8px max(5vw,16px)}
+#nav{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;padding-block:18px;border-bottom:1px solid var(--rule)}
+#nav nav{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px}
+#nav nav a{text-decoration:none;color:var(--mute)}
+#nav nav a:hover{color:var(--ink)}
+.mark{font-weight:700;font-size:15px}
+.pdf{display:inline-block;background:var(--hi);color:#111;font-weight:700;font-size:15px;padding:10px 18px;text-decoration:none;border:1px solid #111}
+.pdf:hover{background:#111;color:var(--hi)}
+.ghost{display:inline-block;padding:10px 18px;border:1px solid currentColor;text-decoration:none;font-size:15px}
+#hero .top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px 56px;align-items:end}
+#hero h1{font-size:clamp(32px,4.2vw,48px);max-width:15em;line-height:1.15}
+#hero .kwline{margin-top:16px;font-size:16px;color:var(--mute)}
+#hero .who{font-size:17px;font-weight:600;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--ink)}
+.stat{padding:14px 0 12px;border-bottom:1px solid var(--rule)}
+.stat:nth-child(odd){padding-right:16px}
+.stat b{display:block;font-size:clamp(26px,2.6vw,32px);letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
+.stat span{display:block;font-size:14px;color:var(--mute);margin-top:2px}
+.fig{position:relative;min-height:270px;margin-top:40px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:14px 'Hanken Grotesk','Noto Sans KR',sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 48px;align-items:end;margin-bottom:36px}
+.head .lede{margin-top:0}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
+.area{padding:20px 20px 24px 0;border-bottom:1px solid var(--rule)}
+.area+.area{padding-left:20px;border-left:1px solid var(--rule)}
+.area p{color:var(--mute);font-size:15px;margin-top:8px}
+.area .tech{font-size:13px;margin-top:12px;color:var(--ink)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.adr{border:1px solid var(--rule);padding:24px;display:flex;flex-direction:column;background:var(--bg)}
+.adr .ctx{font-size:13px;color:var(--mute);margin-bottom:8px}
+.adr dl{margin:16px 0 0;display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:10px 14px}
+.adr dt{font-size:14px;font-weight:700}
+.adr dd{margin:0;font-size:15px;color:var(--mute)}
+.adr .res{margin-top:auto;padding-top:18px}
+.adr .res b{display:block;font-size:21px;letter-spacing:-.02em;border-top:2px solid var(--ink);padding-top:10px}
+.adr .res span{font-size:14px;color:var(--mute)}
+.proj{display:grid;grid-template-columns:150px minmax(0,1fr) 230px;gap:10px 36px;padding:24px 0;border-top:1px solid var(--rule)}
+.proj:last-child{border-bottom:1px solid var(--rule)}
+.yh{margin:36px 0 0;padding-bottom:8px;font-size:22px;font-weight:700;letter-spacing:-.02em;border-bottom:2px solid var(--ink)}
+.yh:first-child{margin-top:0}
+.yh+.proj{border-top:0}
+.proj .when{font-weight:700;font-size:15px;white-space:nowrap}
+.chip{display:inline-block;margin-top:6px;font-size:13px;padding:1px 8px;border:1px solid var(--ink)}
+.chip.lead{background:var(--hi);color:#111;border-color:#111}
+.proj ul{padding-left:18px;display:grid;gap:4px;margin-top:8px;font-size:15px;color:var(--mute)}
+.proj ul strong{color:var(--ink);font-weight:600}
+.proj .tags{font-size:13px;color:var(--mute);line-height:1.8}
+.job{display:grid;grid-template-columns:170px minmax(0,1fr) minmax(0,1.5fr);gap:12px 40px;padding:26px 0;border-top:1px solid var(--rule)}
+.job .yr{font-size:15px;color:var(--mute)}
+.job .co{font-size:19px;font-weight:700}
+.job .role{font-size:15px;color:var(--mute);margin-top:4px}
+.job .sum{font-size:15px}
+.job .sum p+p{margin-top:8px;color:var(--mute)}
+.kwh{margin-top:20px!important;font-weight:700;color:#ecebe7!important}
+.kw{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:8px 16px;margin:10px 0 0;padding-top:12px;border-top:1px solid var(--rule);font-size:15px}
+.kw dt{font-weight:600;color:var(--hi)}
+.kw .sub{display:block;font-size:13px;font-weight:400;color:var(--mute)}
+.kw dd{margin:0;color:var(--mute)}
+@media(max-width:560px){.kw{grid-template-columns:minmax(0,1fr);gap:2px}.kw dd{margin-bottom:8px}}
+.stack{margin-top:28px;font-size:15px;color:var(--mute);border-top:1px solid var(--rule);padding-top:20px}
+.stack b{color:#ecebe7;font-weight:600;margin-right:8px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;padding:14px 0;border-top:1px solid var(--rule)}
+.row .t{font-weight:600}
+.row .k{font-size:14px;color:var(--mute);white-space:nowrap}
+.row .d{grid-column:1/-1;font-size:14px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px 64px}
+#contact .mail{font-size:clamp(22px,3vw,30px);font-weight:700;letter-spacing:-.02em;margin-top:20px;overflow-wrap:anywhere}
+#footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+#footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(max-width:960px){.proj{grid-template-columns:130px minmax(0,1fr)}.proj .tags{grid-column:2}}
+@media(max-width:900px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.area:nth-child(3){padding-left:0;border-left:0}.job{grid-template-columns:140px minmax(0,1fr)}.job .sum{grid-column:1/-1}}
+@media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}.head{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){#hero .top{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.grid4{grid-template-columns:minmax(0,1fr)}.area+.area{padding-left:0;border-left:0}.job,.proj{grid-template-columns:minmax(0,1fr)}.proj .tags{grid-column:1}.adr dl{grid-template-columns:minmax(0,1fr);gap:2px}.adr dd{margin-bottom:8px}}
+</style>
+
+
+<!-- ===== section: nav ===== -->
+<header class="band" style="padding-block:0">
+  <div class="wrap" id="nav">
+    <span class="mark">송경미</span>
+    <nav>
+      <a href="#expertise">전문 영역</a>
+      <a href="#decisions">설계 결정</a>
+      <a href="#projects">프로젝트</a>
+      <a href="#experience">경력</a>
+      <a href="#contact">연락처</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== section: hero ===== -->
+<section id="hero" class="band">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <p class="who">송경미 · Java 백엔드 개발자 · 주문·결제 · 13년+</p>
+        <h1>서비스를 멈추지 않고 주문·결제 시스템을 바꿔 온 백엔드 개발자입니다.</h1>
+        <p class="kwline">중복 결제 방지 · 신규 주문 도메인 설계 · 무중단 DB 마이그레이션 · 제휴사 연동</p>
+        <div class="cta">
+          <a class="ghost" href="#projects">최근 5년 프로젝트</a>
+          <a class="ghost" href="https://github.com/gyeongmisong">GitHub</a>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>장애 0건</b><span>온누리상품권 결제수단 오픈 후 (2026)</span></div>
+        <div class="stat"><b>중단 0회</b><span>장바구니 DB 무중단 마이그레이션 (2022)</span></div>
+        <div class="stat"><b>3곳</b><span>제휴사 실시간 주문 연동 확대 (2023–2026)</span></div>
+        <div class="stat"><b>8종</b><span>할인 정책 계산 로직 구현·검증</span></div>
+      </div>
+    </div>
+    <div class="fig" id="arc" role="img" aria-label="2010년부터 2026년까지 재직 기간과 육아휴직, 2022년 이후 주요 프로젝트 시점"></div>
+  </div>
+</section>
+
+<!-- ===== section: expertise ===== -->
+<section id="expertise" class="band plane">
+  <div class="wrap">
+    <div class="head">
+      <h2>맡겨도 되는 문제 네 가지</h2>
+      <p class="lede">장바구니·주문·결제 영역에서 반복해서 맡아 온 일입니다.</p>
+    </div>
+    <div class="grid4">
+      <div class="area"><h3>중복 결제 방지</h3><p>주문 단위 멱등성 체크에 결제 인증 단계 검증을 더해 이중으로 막고, 같은 방식을 다른 결제수단에 재사용합니다.</p><p class="tech">멱등성 · 거래 ID 매칭 · 결제 콜백 처리</p></div>
+      <div class="area"><h3>무중단 DB 마이그레이션</h3><p>운영 중인 DB를 롤백 가능한 단계로 나눠 이관하고, 데이터 정합성 검증 방법부터 설계합니다.</p><p class="tech">이중 쓰기 · 정합성 검증 · 피처 플래그 롤백</p></div>
+      <div class="area"><h3>이벤트 기반 주문 처리</h3><p>Kafka로 주문 접수·결제 승인·주문 확정을 분리한 구조에서 결제 승인 이후 구간을 구현하고 운영했습니다.</p><p class="tech">승인 응답 처리 · 주문 확정 · 망취소 · 결제 대사</p></div>
+      <div class="area"><h3>대규모 트래픽 대응</h3><p>트래픽이 몰려도 결제 흐름은 지키고, 부가 기능부터 차단할 수 있게 만듭니다.</p><p class="tech">피처 플래그 · Fallback · 장애 모니터링</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== section: decisions ===== -->
+<section id="decisions" class="band">
+  <div class="wrap">
+    <div class="head">
+      <h2>대표 설계 결정 네 가지</h2>
+      <p class="lede">전체 경력에서 판단 근거와 감수한 것이 분명한 네 가지를 골랐습니다. 면접에서 각 항목을 깊게 이야기할 수 있습니다.</p>
+    </div>
+    <div class="grid2">
+      <article class="adr">
+        <p class="ctx">2026 · 온누리상품권 결제수단</p>
+        <h3>별도 경로로 오는 결제 콜백을 주문과 매칭</h3>
+        <dl>
+          <dt>상황</dt><dd>결제 결과 콜백이 웹·앱 구분 없이 별도 경로로 들어와, 주문번호만으로는 요청과 응답을 매칭하기 어려웠음.</dd>
+          <dt>결정</dt><dd>거래 ID 기반 매칭을 확대 적용하고, 인증 요청·콜백 수신·인증 완료를 상태값으로 기록해 실패 지점을 추적. 주문번호 기준 멱등성 체크에 인증 단계 중복 검증을 추가.</dd>
+          <dt>감수한 것</dt><dd>Android 앱 딥링크 호출이 차단되는 문제로 스킴을 바꾸고 앱 버전별로 기능 제한.</dd>
+        </dl>
+        <div class="res"><b>오픈 후 장애 0건</b><span>같은 중복 검증 패턴을 다른 간편결제의 중복 승인 대응에 재사용</span></div>
+      </article>
+      <article class="adr">
+        <p class="ctx">2025–2026 · 주문서 JSP → Vue 전환</p>
+        <h3>핵심 결제 화면을 위험도 순서로 단계 전환</h3>
+        <dl>
+          <dt>상황</dt><dd>결제 직전의 핵심 화면이라 한 번에 바꿀 수 없었고, 서버 렌더링(JSP)에 화면과 로직이 결합돼 있었음.</dd>
+          <dt>결정</dt><dd>독립적인 상품정보·배송지 영역부터 전환하고, 서로 얽힌 할인·쿠폰·결제수단은 억지로 쪼개지 않고 마지막에 함께 전환. 프론트엔드·백엔드 분리를 위해 화면 영역별 API 설계.</dd>
+          <dt>감수한 것</dt><dd>단계별로 나눠 전환하면서 전체 기간이 길어졌고, 서로 얽힌 영역을 마지막에 함께 옮기면서 최종 단계의 전환 범위가 커짐.</dd>
+        </dl>
+        <div class="res"><b>1단계 서비스 반영</b><span>상품정보·배송지 영역 전환 완료. 최종 단계는 설계와 백엔드 API 1차 개발까지 완료 후 이관</span></div>
+      </article>
+      <article class="adr">
+        <p class="ctx">2022 · 장바구니 DB 분리 1단계</p>
+        <h3>장바구니 데이터를 신규 DB로 무중단 이관</h3>
+        <dl>
+          <dt>상황</dt><dd>모든 서비스가 하나의 메인 DB를 공유했고, 읽기 복제본으로 조회 부하만 분산하던 상태.</dd>
+          <dt>결정</dt><dd>이중 쓰기 → 읽기 전환 → 이중 쓰기 제거 → UTF-8·Oracle 19c 전환의 4단계. 단계마다 피처 플래그로 롤백할 수 있게 하고, 정합성 검증 배치로 두 DB를 전수 비교.</dd>
+          <dt>감수한 것</dt><dd>이중 쓰기 기간의 두 DB 운영 부담. 상품 데이터 복제는 그해 걷어내지 못하고 2단계로 넘김.</dd>
+        </dl>
+        <div class="res"><b>서비스 중단 없이 이관</b><span>2단계(팀)에서 복제 테이블 98개 중 78개 의존 제거</span></div>
+      </article>
+      <article class="adr">
+        <p class="ctx">2021 · T멤버십 개편 대응</p>
+        <h3>받은 데이터를 다 저장하지 않기</h3>
+        <dl>
+          <dt>상황</dt><dd>SKT T멤버십이 할인형·적립형 선택 구조로 바뀌어 11번가가 가입 상태를 직접 관리해야 했음.</dd>
+          <dt>결정</dt><dd>가입정보 테이블과 실시간 연동 API를 설계. 등급 중 할인·적립이 불가한 Lite 등급만 저장하고, 등급은 공통 코드로 관리해 확장 여지를 둠.</dd>
+          <dt>감수한 것</dt><dd>모든 등급을 갖고 있지 않아, 다른 등급이 필요해지면 코드 추가와 연동 보완이 필요.</dd>
+        </dl>
+        <div class="res"><b>연간 등급 개편 연동 축소</b><span>골드·실버 간 개편 회원은 다시 연동할 필요가 없어짐</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== section: projects ===== -->
+<section id="projects" class="band plane">
+  <div class="wrap">
+    <div class="head">
+      <h2>최근 5년 프로젝트</h2>
+    </div>
+    <div class="plist">
+      <p class="yh">2026</p>
+      <div class="proj">
+        <div><p class="when">2026</p><span class="chip">설계·개발</span></div>
+        <div><h3>온누리상품권 결제수단 추가</h3><ul><li>인증 금액을 <strong>판매자 단위 합산</strong>으로 외부 기관과 협의, 결제 인증 API 연동</li><li>거래 ID 기반 콜백 매칭과 중복 결제 방지, 피처 플래그 사전 배포로 일정 내 오픈</li></ul></div>
+        <p class="tags">Java · Spring · 결제 인증 API · 멱등성</p>
+      </div>
+      <div class="proj">
+        <div><p class="when">2026</p><span class="chip">설계·개발</span></div>
+        <div><h3>프로모션 쿠폰 설정 DB 전환</h3><ul><li>문자열로 관리하던 숙박 할인 캠페인 설정을 캠페인·쿠폰 <strong>1:N 테이블</strong>로 전환, 쿠폰번호 PK로 중복 등록 차단</li><li>10분 로컬 캐시 적용, 사전 배포로 3개월간 캠페인 안정 운영. 등록 쿼리 자동 생성 AI 도구를 만들어 팀에 공유</li></ul></div>
+        <p class="tags">Oracle · 데이터 모델링 · 캐시</p>
+      </div>
+      <p class="yh">2025</p>
+      <div class="proj">
+        <div><p class="when">2025–2026</p><span class="chip">설계·개발</span></div>
+        <div><h3>주문서 프론트·백엔드 분리 API</h3><ul><li>JSP 주문서의 Vue 전환을 위해 주문서 요청 정보 저장·식별자 발급·조회 API 설계</li><li>화면 영역별 단계 전환 설계, 연관 API 영향도 분석</li></ul></div>
+        <p class="tags">Java · Spring · REST API · Vue.js</p>
+      </div>
+      <div class="proj">
+        <div><p class="when">2025</p><span class="chip">설계·개발</span></div>
+        <div><h3>이마트 입점 주문 정책</h3><ul><li>이마트 입점에 맞춘 장바구니·주문 정책 개발</li><li>입점 과정의 주문 영역 이슈 점검·대응</li></ul></div>
+        <p class="tags">주문 정책 · 입점 연동</p>
+      </div>
+      <p class="yh">2024</p>
+      <div class="proj">
+        <div><p class="when">2024</p><span class="chip">설계·개발</span></div>
+        <div><h3>SK렌터카 버티컬 주문 시스템 구축</h3><ul><li>견적·계약 기반 거래에 맞춰 <strong>기존 주문서와 분리된 신규 주문 흐름</strong> 설계·구현</li><li>견적 조회 → 견적 생성 → 계약 완료 → 출고 완료의 주문 생명주기와 상태 정의, 견적 데이터 모델링</li><li>견적 조회·생성·갱신 API, 계약·출고 상태 변경 배치, SK렌터카 시스템과 진행 상태 연계</li></ul></div>
+        <p class="tags">도메인 모델링 · 주문 상태 설계 · 외부 API · 배치</p>
+      </div>
+      <p class="yh">2023</p>
+      <div class="proj">
+        <div><p class="when">2023–2026</p><span class="chip">설계·개발</span></div>
+        <div><h3>제휴사 주문 데이터 연동</h3><ul><li>2023년 나스미디어를 시작으로 2024–2026년 아프리카TV·OK캐쉬백까지 <strong>실시간 전송 대상 확대</strong>, 애드픽 배치 전송 운영</li><li>주문 확정과 외부 전송을 분리해 제휴사 지연이 주문에 영향 없도록 구성, 연동 실패 원인 유형화</li></ul></div>
+        <p class="tags">REST API · 배치 · 외부 연동</p>
+      </div>
+      <p class="yh">2022</p>
+      <div class="proj">
+        <div><p class="when">2022–2023</p><span class="chip">설계·개발</span></div>
+        <div><h3>장바구니 DB 분리와 도메인 간 의존성 제거</h3><ul><li>1단계: 4단계 무중단 마이그레이션, 데이터 정합성 검증 배치</li><li>2단계(팀 과제): 상품·주문 간 조인 쿼리 분리, 복제 테이블 98개 중 78개 의존 제거</li></ul></div>
+        <p class="tags">Oracle 19c · 데이터 마이그레이션 · SQL</p>
+      </div>
+      <p class="yh">상시 업무</p>
+      <div class="proj">
+        <div><p class="when">2022–2026</p><span class="chip">운영</span></div>
+        <div><h3>주문 시스템 운영 안정화</h3><ul><li>Kafka 기반 비동기 주문에서 결제 승인 응답 처리·주문 확정·망취소 운영, 상용 주문 오류 이슈 대응</li><li>십일절 등 대규모 트래픽 이벤트 대비 부가 기능 차단 플래그, 외부 조회 장애 시 Fallback, 주문 실패 로그 모니터링</li><li>타 팀의 정책·성능 문의에 기술 판단 회신, 팀 내 설계 검토, 장애 접수 시 원인 분석 주도</li></ul></div>
+        <p class="tags">Kafka · 장애 대응 · 모니터링</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== section: experience ===== -->
+<section id="experience" class="band deep">
+  <div class="wrap">
+    <h2>경력</h2>
+    <div style="margin-top:32px">
+      <div class="job">
+        <p class="yr">2013.06 – 2026.07</p>
+        <div><p class="co">(주)십일번가</p><p class="role">주문클레임개발팀 · 백엔드 개발자</p></div>
+        <div class="sum">
+          <p>장바구니·주문서·주문완료 영역의 백엔드 개발과 운영. 최근 5년의 일은 위 프로젝트에 정리했습니다.</p>
+          <p class="kwh">2013–2021 주요 경험</p>
+          <dl class="kw">
+            <dt>모바일 앱 결제<span class="sub">모바일개발팀</span></dt><dd>11pay 간편결제 내재화, 원클릭 결제, 앱 결제수단 연동</dd>
+            <dt>카드 결제 인증</dt><dd>안심클릭·우리카드 MPI 인증, KB국민 앱카드 인증, 해외카드 비인증 결제</dd>
+            <dt>할인·쿠폰</dt><dd>쿠폰할인, 카드 추가할인, 카드사 청구할인, 적립 프로모션</dd>
+            <dt>멤버십·포인트</dt><dd>T멤버십 개편 대응 설계, OK캐쉬백·해피머니 연동</dd>
+            <dt>신규 버티컬 서비스</dt><dd>티켓 예매, 항공권, 렌탈, 휴대폰샵, SK렌터카 입점의 주문·결제 구축</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="job">
+        <p class="yr">2010.12 – 2012.07</p>
+        <div><p class="co">커머스플래닛 (현 11번가)</p><p class="role">Escrow개발팀 · 매니저</p></div>
+        <div class="sum"><p>마이페이지, 판매자 어드민, 운영 어드민의 주문·배송 기능 개발 및 운영</p></div>
+      </div>
+    </div>
+    <p class="stack"><b>사용 기술</b>Java · Spring Boot · Spring Batch · MyBatis · Oracle · Kafka · REST API · JSP · Vue.js · Cursor · Claude Code</p>
+  </div>
+</section>
+
+<!-- ===== section: credentials ===== -->
+<section id="credentials" class="band">
+  <div class="wrap two">
+    <div>
+      <h2>학력·자격</h2>
+    </div>
+    <div>
+      <div class="row"><span class="t">홍익대학교 컴퓨터공학 졸업</span><span class="k">2005.03 – 2010.08</span></div>
+      <div class="row"><span class="t">정보처리기사</span><span class="k">2009.11</span><span class="d">한국산업인력공단</span></div>
+      <div class="row"><span class="t">SQL 개발자 (SQLD)</span><span class="k">2026.09</span><span class="d">한국데이터산업진흥원</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== section: contact ===== -->
+<section id="contact" class="band plane">
+  <div class="wrap two">
+    <div>
+      <h2>주문·결제 도메인의 시니어 포지션을 찾고 있습니다</h2>
+      <p class="lede">레거시와 새 구조가 함께 있는 환경에서 무중단 전환과 결제 안정성을 맡을 수 있습니다.</p>
+    </div>
+    <div>
+      <p class="mail"><a href="mailto:dev.kmsong@gmail.com" style="text-decoration:none">dev.kmsong@gmail.com</a></p>
+      <p class="note" style="margin-top:6px">github.com/gyeongmisong</p>
+      <div class="cta">
+        <a class="ghost" href="https://github.com/gyeongmisong">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== section: footer ===== -->
+<footer id="footer" class="band" style="padding-block:20px">
+  <div class="wrap"><span>© 2026 송경미</span><span>마지막 업데이트 2026년 12월</span></div>
+</footer>
+
+<script>
+{
+  const jobs=[
+    {from:2010.92,to:2012.58,name:'커머스플래닛',short:'CP'},
+    {from:2013.42,to:2026.58,name:'(주)십일번가 · 주문클레임개발팀',short:'십일번가'}
+  ];
+  const leave={from:2018.92,to:2020.33};
+  const recent=2022;
+  const events=[
+    {y:2022.4,t:'장바구니 DB 마이그레이션',s:'DB 이관'},
+    {y:2023.4,t:'제휴사 실시간 연동',s:'제휴 연동'},
+    {y:2024.4,t:'SK렌터카 주문 시스템',s:'렌터카'},
+    {y:2025.3,t:'주문서 프론트·백엔드 분리',s:'주문서'},
+    {y:2026.4,t:'온누리상품권 오픈',s:'온누리',hi:true}
+  ];
+  const box=document.getElementById('arc');
+  const draw=()=>{
+    const W=box.clientWidth,H=box.clientHeight,narrow=W<560;
+    const m={l:2,r:2,t:16,b:40};
+    const x=y=>m.l+(y-2010.5)/(2027-2010.5)*(W-m.l-m.r);
+    const bandH=Math.min(56,H*0.22),bandY=H-m.b-bandH;
+    let s=`<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="var(--plane)"/><line x1="0" y1="0" x2="0" y2="6" stroke="var(--mute)" stroke-width="1.5"/></pattern></defs>`;
+    const recentEnd=jobs[jobs.length-1].to;
+    s+=`<rect x="${x(recent)}" y="${m.t-6}" width="${x(recentEnd)-x(recent)}" height="${bandY-m.t+6}" fill="var(--plane)"/>`;
+    s+=`<text x="${x(recentEnd)-8}" y="${m.t+10}" text-anchor="end" style="fill:var(--mute);stroke:var(--plane)" font-size="13">최근 5년</text>`;
+    jobs.forEach(j=>{
+      s+=`<rect x="${x(j.from)}" y="${bandY}" width="${x(j.to)-x(j.from)}" height="${bandH}" fill="var(--mass)"/>`;
+      const label=narrow?j.short:j.name,w=j.from<2012?x(j.to)-x(j.from):x(leave.from)-x(j.from);
+      if(w>label.length*10+16)s+=`<text x="${x(j.from)+8}" y="${bandY+bandH-12}" style="fill:var(--bg);stroke:none" font-weight="600">${label}</text>`;
+    });
+    s+=`<rect x="${x(leave.from)}" y="${bandY}" width="${x(leave.to)-x(leave.from)}" height="${bandH}" fill="url(#hatch)"/>`;
+    s+=`<text x="${(x(leave.from)+x(leave.to))/2}" y="${bandY+bandH+18}" text-anchor="middle" style="fill:var(--mute)" font-size="13">${narrow?'휴직':'육아휴직'}</text>`;
+    events.forEach((e,i)=>{
+      const ex=x(e.y),top=m.t+8+i*Math.min(30,(bandY-m.t-30)/events.length);
+      s+=`<line x1="${ex}" x2="${ex}" y1="${top+6}" y2="${bandY+bandH}" stroke="var(--ink)" stroke-width="${e.hi?3:1.5}"/>`;
+      s+=`<circle cx="${ex}" cy="${top+6}" r="6" fill="${e.hi?'var(--hi)':'var(--bg)'}" stroke="var(--ink)" stroke-width="1.5"/>`;
+      s+=`<text x="${ex-12}" y="${top+11}" text-anchor="end" font-weight="700">${narrow?e.s:e.t}</text>`;
+    });
+    const ticks=narrow?[2011,2016,2021,2026]:[2011,2013,2015,2017,2019,2021,2023,2025];
+    ticks.forEach(t=>{s+=`<text x="${x(t)}" y="${H-4}" text-anchor="middle" style="fill:var(--mute)">${t}</text>`});
+    box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${s}</svg>`;
+  };
+  const ro=new ResizeObserver(draw);ro.observe(box);
+}
+</script>
